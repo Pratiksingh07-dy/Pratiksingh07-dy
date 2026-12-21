@@ -109,4 +109,4 @@ Currently interning and learning hands-on. More details coming soon.
 
 ## 🤝 Let's connect
 
-I'm always happy to talk about AI, projects and opportunities. The best ways to reach me are my [portfolio](https://pratik-singh-jade.vercel.app/) and [LinkedIn](https://www.linkedin.com/in/pratiksingh2005/).
+I'm always happy to talk about AI, projects and opportunities. The best ways to reach me are my [portfolio](https://pratik-singh-v2.vercel.app/) and [LinkedIn](https://www.linkedin.com/in/pratiksingh2005/).
