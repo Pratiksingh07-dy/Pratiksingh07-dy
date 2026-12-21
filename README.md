@@ -88,6 +88,7 @@ Currently interning and learning hands-on. More details coming soon.
 
 | Certificate | Issuer | Year |
 |---|---|---|
+| From Tokens to Transformers: A Course on GenAI x LLM Mastery | IIT, Guwahati | 2026 |
 | Java Programming for Beginners | Simplilearn | 2026 |
 | Getting Started with Generative AI | IBM SkillsBuild | 2026 |
 | Python Essentials 1 | Cisco Networking Academy & OpenEDG | 2026 |
